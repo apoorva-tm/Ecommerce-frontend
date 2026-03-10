@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import ProductTable from '../components/ProductTable';
 import './Products.css';
 
-const API_URL = 'http://localhost:5000/api/products';
+const API_URL = 'https://apoorva-ecom-be-601301135282.us-central1.run.app/api/products';
 
 const Products = () => {
     const [products, setProducts] = useState([]);

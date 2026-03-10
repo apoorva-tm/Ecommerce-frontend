@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './Orders.css';
 
-const API_URL = 'http://localhost:5000/api/orders';
+const API_URL = 'https://apoorva-ecom-be-601301135282.us-central1.run.app/api/orders';
 
 const Orders = () => {
     const [orders, setOrders] = useState([]);

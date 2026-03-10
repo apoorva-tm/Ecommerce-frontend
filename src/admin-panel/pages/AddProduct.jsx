@@ -4,7 +4,7 @@ import { useNavigate, useParams } from 'react-router-dom';
 import ProductForm from '../components/ProductForm';
 import './Products.css';
 
-const API_URL = 'http://localhost:5000/api/products';
+const API_URL = 'https://apoorva-ecom-be-601301135282.us-central1.run.app/api/products';
 
 const AddProduct = () => {
     const { id } = useParams();
